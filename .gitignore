@@ -1,0 +1,27 @@
+node_modules/
+.next/
+.venv/
+__pycache__/
+.env.local
+*.pyc
+.pytest_cache/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Python caches and test artifacts
+venv/
+.mypy_cache/
+.ruff_cache/
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Generated and backup files
+*.tsbuildinfo
+*.backup.tsx

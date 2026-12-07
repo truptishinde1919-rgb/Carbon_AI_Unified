@@ -1,0 +1,52 @@
+{
+ "Coconut Shell": {
+  "Raw_Material_Mass_g": 3343.3,
+  "Initial_Moisture_pct": 11.18,
+  "Carbonization_Temperature_C": 700.0,
+  "Carbonization_Time_min": 90.0,
+  "Activation_Ratio_KOH_or_Activator": 2.08,
+  "Activation_Temperature_C": 800.0,
+  "Activation_Time_min": 90.0,
+  "Capacitance_F_per_g": 301.3
+ },
+ "Corncob": {
+  "Raw_Material_Mass_g": 2073.45,
+  "Initial_Moisture_pct": 10.94,
+  "Carbonization_Temperature_C": 625.0,
+  "Carbonization_Time_min": 75.0,
+  "Activation_Ratio_KOH_or_Activator": 1.4,
+  "Activation_Temperature_C": 750.0,
+  "Activation_Time_min": 60.0,
+  "Capacitance_F_per_g": 266.9
+ },
+ "Sawdust": {
+  "Raw_Material_Mass_g": 3151.55,
+  "Initial_Moisture_pct": 10.72,
+  "Carbonization_Temperature_C": 600.0,
+  "Carbonization_Time_min": 90.0,
+  "Activation_Ratio_KOH_or_Activator": 1.52,
+  "Activation_Temperature_C": 775.0,
+  "Activation_Time_min": 60.0,
+  "Capacitance_F_per_g": 248.15
+ },
+ "Sugarcane Bagasse": {
+  "Raw_Material_Mass_g": 2409.0,
+  "Initial_Moisture_pct": 10.83,
+  "Carbonization_Temperature_C": 650.0,
+  "Carbonization_Time_min": 60.0,
+  "Activation_Ratio_KOH_or_Activator": 1.73,
+  "Activation_Temperature_C": 750.0,
+  "Activation_Time_min": 60.0,
+  "Capacitance_F_per_g": 258.2
+ },
+ "_all": {
+  "Raw_Material_Mass_g": 2982.6,
+  "Initial_Moisture_pct": 10.8,
+  "Carbonization_Temperature_C": 650.0,
+  "Carbonization_Time_min": 90.0,
+  "Activation_Ratio_KOH_or_Activator": 1.75,
+  "Activation_Temperature_C": 750.0,
+  "Activation_Time_min": 60.0,
+  "Capacitance_F_per_g": 269.4
+ }
+}

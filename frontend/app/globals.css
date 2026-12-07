@@ -1,0 +1,16 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+:root { color-scheme: dark; }
+body { @apply bg-bg text-zinc-200 antialiased; background-image: radial-gradient(900px 400px at 80% -10%, rgba(34,197,94,.08), transparent), radial-gradient(700px 300px at -10% 20%, rgba(56,189,248,.05), transparent); }
+.card { @apply rounded-xl border border-edge bg-panel/80 p-4 backdrop-blur; }
+.btn { @apply inline-flex items-center gap-2 rounded-lg border border-edge bg-panel px-3 py-1.5 text-sm text-zinc-200 transition hover:border-brand/60 hover:text-white disabled:opacity-40 disabled:hover:border-edge; }
+.btn-primary { @apply border-brand/60 bg-brand/15 text-brand2 hover:bg-brand/25; }
+.inp { @apply w-full rounded-md border border-edge bg-black/40 px-2 py-1 text-sm text-zinc-100 outline-none focus:border-brand/70; }
+.lbl { @apply mb-1 block text-xs text-muted; }
+h1 { @apply text-2xl font-semibold tracking-tight text-white; }
+h2 { @apply text-lg font-semibold text-white; }
+@keyframes flow { to { stroke-dashoffset: -24; } }
+.flow { stroke-dasharray: 6 6; animation: flow 1s linear infinite; }
+@keyframes glow { 0%,100% { opacity:.55 } 50% { opacity:1 } }
+.glow { animation: glow 2.2s ease-in-out infinite; }
+@keyframes rise { from { transform: translateY(6px); opacity: 0 } to { transform: none; opacity: 1 } }
+.rise { animation: rise .5s ease both; }
