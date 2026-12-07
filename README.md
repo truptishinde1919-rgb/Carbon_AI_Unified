@@ -1,81 +1,79 @@
 ﻿# CARBON-AI â€” From Waste to Carbon to Energy
 # 🌱 Carbon-AI
-### AI-Powered Biomass to Biochar & Supercapacitor Research Platform
+### AI-Powered Biomass to Biochar & Supercapacitor Platform
 
-**Carbon-AI** is an AI-powered platform designed to support biomass waste conversion research. It combines machine learning, material-property analysis, carbonization process visualization, and supercapacitor-related research in one integrated web application.
+Carbon-AI is an AI-powered research platform designed to explore the conversion of agricultural waste into carbon-based materials and their potential applications in energy storage.
 
-The platform aims to connect the complete workflow:
-
-**Biomass Waste → Pyrolysis → Biochar → Electrode Material → Supercapacitor → Electrical Analysis**
+**Biomass Waste → Pyrolysis → Biochar → Electrode → Supercapacitor → Electrical Analysis**
 
 ---
 
-## 🚀 Live Application
+## 🌐 Live Application
 
-- **Frontend:** [Open Carbon-AI](YOUR-VERCEL-DOMAIN)
-- **Backend API:** https://carbon-ai-api-0b90.onrender.com
-- **API Health Check:** https://carbon-ai-api-0b90.onrender.com/api/health
+| Component | Link |
+|---|---|
+| Frontend Application | [https://vercel.com/truptii-projects/carbon-ai-kk4l](https://vercel.com/truptii-projects/carbon-ai-kk4l) |
+| Backend API | https://carbon-ai-api-0b90.onrender.com |
+| Backend Health Check | https://carbon-ai-api-0b90.onrender.com/api/health |
+| GitHub Repository | https://github.com/truptishinde1919-rgb/carbon-ai |
+| Vercel Project Dashboard | https://vercel.com/truptii-projects/carbon-ai-kk4l |
 
 ---
 
 ## 🎯 Project Objectives
 
-- Explore the conversion of agricultural waste into valuable carbon-based materials.
-- Predict biochar yield using machine learning.
-- Study biomass composition and material properties.
-- Visualize pyrolysis and carbonization-related parameters.
-- Explore biochar-based electrode materials for supercapacitor applications.
-- Analyze electrical parameters such as voltage, current, capacitance, and power.
+- Convert agricultural waste into useful carbon-based materials.
+- Predict biochar yield using Machine Learning.
+- Analyze biomass composition and material properties.
+- Explore pyrolysis and carbonization parameters.
+- Study biochar-based electrode materials.
+- Explore supercapacitor applications and electrical performance.
 
 ## ✨ Key Features
 
 ### 1. AI-Based Biochar Yield Prediction
-- Machine learning-based biochar yield prediction.
-- Random Forest model.
-- Input-based prediction using biomass and pyrolysis parameters.
-- Model-driven output for research and experimentation.
+- Random Forest Regression model.
+- Biomass and pyrolysis parameter inputs.
+- Predicted biochar yield percentage.
 
 ### 2. Biomass Material Analysis
-- Biomass material selection.
+- Agricultural biomass material selection.
 - Material composition and property analysis.
-- Agricultural waste research support.
+- Research-based material information.
 
-### 3. Pyrolysis & Carbonization Visualization
-- Explore pyrolysis process parameters.
-- Understand the relationship between temperature and biochar production.
-- Visualize process-related information.
+### 3. Pyrolysis Simulation & Visualization
+- Pyrolysis parameter exploration.
+- Temperature-related analysis.
+- Carbonization process visualization.
 
 ### 4. Electrode Material Research
-- Explore biochar-based electrode materials.
-- Study material properties relevant to energy storage.
-- Support research into carbon-based electrode development.
+- Biochar-based electrode exploration.
+- Carbon material properties.
+- Electrode-related research visualization.
 
 ### 5. Supercapacitor Analysis
-- Explore supercapacitor concepts and configurations.
-- Study electrical parameters.
-- Visualize voltage, current, and power-related information.
+- Supercapacitor concepts and configurations.
+- Voltage and current analysis.
+- Capacitance and power-related visualization.
 
-### 6. Research & Data Visualization
-- Research-focused information.
-- Graphs and analytical dashboards.
-- Material and process visualization.
+### 6. Research Dashboard
+- Graphs and analytical visualizations.
+- Material and process information.
+- Research-oriented data presentation.
 
 ---
 
-## 🧠 Machine Learning
+## 🧠 Machine Learning Model
 
-The project uses a **Random Forest Regression** approach for biochar yield prediction.
-
-| Component | Description |
+| Parameter | Details |
 |---|---|
-| ML Algorithm | Random Forest Regressor |
-| Task | Biochar yield prediction |
-| Input | Biomass and pyrolysis parameters |
-| Output | Predicted biochar yield (%) |
+| Model | Random Forest Regressor |
+| Task | Biochar Yield Prediction |
+| Output | Predicted Biochar Yield (%) |
 | Framework | Scikit-learn |
 | Data Processing | Pandas, NumPy |
 
-The model supports research-oriented predictions. Predictions should not be treated as verified laboratory measurements.
+The model provides research-oriented estimates and does not replace laboratory measurements.
 
 ---
 
@@ -85,7 +83,7 @@ The model supports research-oriented predictions. Predictions should not be trea
 |---|---|
 | Frontend | Next.js, React |
 | Backend | Python, FastAPI |
-| Machine Learning | Scikit-learn, Random Forest |
+| Machine Learning | Scikit-learn |
 | Data Processing | Pandas, NumPy |
 | Visualization | Recharts |
 | Frontend Deployment | Vercel |
@@ -112,39 +110,37 @@ carbon-ai/
 │   ├── app/
 │   ├── components/
 │   ├── lib/
-│   ├── public/
 │   └── package.json
 │
-├── .gitignore
 ├── README.md
+├── .gitignore
 └── render.yaml
 ```
 
 ---
 
-## ⚙️ Installation & Setup
+## ⚙️ Local Installation
 
 ### Prerequisites
-
 - Python 3.10+
 - Node.js and npm
 - Git
 
-### 1. Clone the Repository
+### 1. Clone Repository
 
 ```bash
 git clone https://github.com/truptishinde1919-rgb/carbon-ai.git
 cd carbon-ai
 ```
 
-### 2. Backend Setup
+### 2. Start Backend
 
 ```bash
 cd backend
 python -m venv .venv
 ```
 
-Activate the environment on Windows:
+Activate on Windows:
 
 ```powershell
 .venv\Scripts\Activate.ps1
@@ -156,19 +152,15 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
-Start the backend:
+Run backend:
 
 ```bash
 uvicorn app.main:app --reload
 ```
 
-Backend runs locally at:
+Backend URL: `http://127.0.0.1:8000`
 
-```text
-http://127.0.0.1:8000
-```
-
-### 3. Frontend Setup
+### 3. Start Frontend
 
 Open another terminal:
 
@@ -177,58 +169,67 @@ cd frontend
 npm install
 ```
 
-Create a `.env.local` file in the frontend directory:
+Create `frontend/.env.local`:
 
 ```env
 NEXT_PUBLIC_API_URL=http://127.0.0.1:8000
 ```
 
-Start the frontend:
+Run frontend:
 
 ```bash
 npm run dev
 ```
 
-Frontend runs locally at:
+Frontend URL: `http://localhost:3000`
+
+---
+
+## 🚀 Deployment Architecture
 
 ```text
-http://localhost:3000
+             USER
+               |
+               v
+       NEXT.JS FRONTEND
+             VERCEL
+               |
+               | API Requests
+               v
+        FASTAPI BACKEND
+             RENDER
+               |
+               v
+       MACHINE LEARNING
+       RANDOM FOREST MODEL
+               |
+               v
+       BIOCHAR PREDICTION
 ```
 
----
-
-## 🌐 Deployment
-
-| Service | Platform |
-|---|---|
-| Frontend | Vercel |
-| Backend | Render |
-| Source Code | GitHub |
-
-The frontend communicates with the FastAPI backend through the `NEXT_PUBLIC_API_URL` environment variable.
-
----
-
-## 📊 Data & Research Disclaimer
-
-Carbon-AI is a research and demonstration platform.
-
-- Machine learning predictions are estimates, not guaranteed experimental results.
-- Literature-based values should be interpreted with their original research context.
-- Synthetic dashboard values are for demonstration and visualization only.
-- Simulated electrical outputs must not be represented as actual hardware measurements.
-- Actual biochar production, electrode performance, and supercapacitor testing require physical experiments and laboratory validation.
+The frontend connects to the backend through the `NEXT_PUBLIC_API_URL` environment variable.
 
 ---
 
 ## 🔬 Future Scope
 
-- Integration of additional agricultural biomass datasets.
-- Improved ML models for biochar yield and material-property prediction.
+- Additional agricultural biomass datasets.
+- Improved biochar yield prediction.
 - Pyrolysis reactor simulation.
-- Biochar electrode fabrication and characterization.
-- Supercapacitor prototyping and electrical testing.
-- Integration of real-time sensor data from experimental hardware.
+- Biochar electrode fabrication.
+- Supercapacitor prototype development.
+- Real-time sensor integration.
+- Experimental voltage, current and power measurements.
+
+---
+
+## 📊 Data Disclaimer
+
+- ML predictions are estimates.
+- Literature values retain their original research context.
+- Synthetic dashboard values are for demonstration only.
+- Simulated electrical outputs are not actual hardware measurements.
+- Physical experiments and laboratory validation are required to verify material and supercapacitor performance.
 
 ---
 
@@ -236,16 +237,15 @@ Carbon-AI is a research and demonstration platform.
 
 **Carbon-AI Project Team**
 
-Developed as an AI/ML and sustainable technology research project focused on agricultural waste utilization and carbon-based energy storage.
+An AI/ML and sustainable technology research project focused on agricultural waste utilization and carbon-based energy storage.
 
 ---
 
 ## 📜 License
 
-This project is intended for educational, research, and demonstration purposes. Refer to the repository's LICENSE file for licensing terms.
+Refer to the repository's LICENSE file for licensing terms.
 
 ---
 
 **Turning Agricultural Waste into a Resource for Sustainable Energy. 🌱⚡**
-
 
