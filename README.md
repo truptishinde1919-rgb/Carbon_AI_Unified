@@ -12,11 +12,11 @@ Carbon-AI is an AI-powered research platform designed to explore the conversion 
 
 | Component | Link |
 |---|---|
-| Frontend Application | [https://vercel.com/truptii-projects/carbon-ai-kk4l](https://vercel.com/truptii-projects/carbon-ai-kk4l) |
+| Frontend Application | https://carbon-ai-kk4l.vercel.app/ |
 | Backend API | https://carbon-ai-api-0b90.onrender.com |
 | Backend Health Check | https://carbon-ai-api-0b90.onrender.com/api/health |
 | GitHub Repository | https://github.com/truptishinde1919-rgb/carbon-ai |
-| Vercel Project Dashboard | https://vercel.com/truptii-projects/carbon-ai-kk4l |
+| Vercel Project Dashboard | https://carbon-ai-kk4l.vercel.app/ |
 
 ---
 
