@@ -1,4 +1,4 @@
-﻿# CARBON-AI â€” From Waste to Carbon to Energy
+﻿# CARBON-AI  From Waste to Carbon to Energy
 # 🌱 Carbon-AI
 ### AI-Powered Biomass to Biochar & Supercapacitor Platform
 
