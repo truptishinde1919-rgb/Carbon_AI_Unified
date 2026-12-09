@@ -115,75 +115,7 @@ carbon-ai/
 ├── README.md
 ├── .gitignore
 └── render.yaml
-```
 
----
-
-## ⚙️ Local Installation
-
-### Prerequisites
-- Python 3.10+
-- Node.js and npm
-- Git
-
-### 1. Clone Repository
-
-```bash
-git clone https://github.com/truptishinde1919-rgb/carbon-ai.git
-cd carbon-ai
-```
-
-### 2. Start Backend
-
-```bash
-cd backend
-python -m venv .venv
-```
-
-Activate on Windows:
-
-```powershell
-.venv\Scripts\Activate.ps1
-```
-
-Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-Run backend:
-
-```bash
-uvicorn app.main:app --reload
-```
-
-Backend URL: `http://127.0.0.1:8000`
-
-### 3. Start Frontend
-
-Open another terminal:
-
-```bash
-cd frontend
-npm install
-```
-
-Create `frontend/.env.local`:
-
-```env
-NEXT_PUBLIC_API_URL=http://127.0.0.1:8000
-```
-
-Run frontend:
-
-```bash
-npm run dev
-```
-
-Frontend URL: `http://localhost:3000`
-
----
 
 ## 🚀 Deployment Architecture
 
@@ -239,13 +171,7 @@ The frontend connects to the backend through the `NEXT_PUBLIC_API_URL` environme
 
 An AI/ML and sustainable technology research project focused on agricultural waste utilization and carbon-based energy storage.
 
----
 
-## 📜 License
-
-Refer to the repository's LICENSE file for licensing terms.
-
----
 
 **Turning Agricultural Waste into a Resource for Sustainable Energy. 🌱⚡**
 
